@@ -4,6 +4,6 @@ npm install --save-dev  tsc-watch
 
 npm install concurrently --save-dev 
 
-tsc --init
+tsc --init // create tsconfig
 
 
